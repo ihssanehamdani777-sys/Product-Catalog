@@ -1,6 +1,7 @@
 import Header from "./components/Header";
 import ProductList from "./components/ProductList";
 import Footer from "./components/Footer";
+import ProductCard from "./components/ProductCard";
 import "./App.css";
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
     <>
       <Header />
       <main>
+        <ProductCard />
         <ProductList />
       </main>
       <Footer />
